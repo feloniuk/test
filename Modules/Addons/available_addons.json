@@ -1,0 +1,82 @@
+{
+    "addons": [
+        {
+            "name": "Coinbase",
+            "alias": "coinbase",
+            "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+            "image": [
+            ],
+            "price_type": "premium",
+            "price": "$20",
+            "version": "1.0",
+            "require_version": "1.8",
+            "last_update_date": "10-10-2022",
+            "meta": []
+        },
+        {
+            "name": "CoinPayment",
+            "alias": "coinpayment",
+            "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+            "image": [
+            ],
+            "price_type": "premium",
+            "price": "15$",
+            "version": "2.5",
+            "require_version": "1.1",
+            "last_update_date": "05-07-2022",
+            "meta": []
+        },
+        {
+            "name": "Paypal",
+            "alias": "paypal",
+            "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+            "image": [
+            ],
+            "price_type": "premium",
+            "price": "30$",
+            "version": "2.1",
+            "require_version": "0.1",
+            "last_update_date": "03-11-2022",
+            "meta": []
+        },
+        {
+            "name": "Recaptcha",
+            "alias": "recaptcha",
+            "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+            "image": [
+            ],
+            "price_type": "free",
+            "price": "Free",
+            "version": "2.0",
+            "require_version": "1.7",
+            "last_update_date": "02-11-2022",
+            "meta": []
+        },
+        {
+            "name": "Stripe",
+            "alias": "stripe",
+            "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+            "image": [
+            ],
+            "price_type": "premium",
+            "price": "05$",
+            "version": "1.9",
+            "require_version": "1.8",
+            "last_update_date": "19-02-2022",
+            "meta": []
+        },
+        {
+            "name": "OpenAI",
+            "alias": "openai",
+            "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+            "image": [
+            ],
+            "price_type": "premium",
+            "price": "05$",
+            "version": "1.9",
+            "require_version": "1.8",
+            "last_update_date": "19-02-2022",
+            "meta": []
+        }
+    ]
+}

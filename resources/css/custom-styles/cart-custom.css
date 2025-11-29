@@ -1,0 +1,60 @@
+.custom-order__summary, .custom-payment__block{
+    border-radius: 10px;
+}
+
+.btn-animation-btn {
+    background: linear-gradient(-45deg,
+    #fd1d1d,
+    #fd1d1d,
+    #fd1d1d,
+    #ffcc00,
+    #fd1d1d,
+    #fd1d1d,
+    #fd1d1d);
+}
+
+.btn-animation {
+    transition: all 0.3s ease;
+    background-size: 400% 400% !important;
+    animation: background 10s ease infinite;
+}
+.custom-btn__order{
+    border-radius: 52px;
+    max-height: 44px;
+    max-width: 300px;
+}
+.buyer-protection__img{
+    height: 40px;
+}
+
+/** Keyframes */
+
+@keyframes background {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes background-test {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 50% 20%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+

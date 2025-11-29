@@ -1,0 +1,18 @@
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
+     Active: inactive (dead) since Sun 2023-09-03 00:19:23 MSK; 18s ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+    Process: 1646 ExecStart=/usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock (code=exited, status=0/SUCCESS)
+   Main PID: 1646 (code=exited, status=0/SUCCESS)
+
+вер 03 00:19:21 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:21.674548309+03:00" level=warning msg="ShouldRestart failed, container will not be restarted" container=491ca6b39a70b1da49fe75ff2f9697b3b9ef7ee4b0ec1a4f8926b93076d6f48d daemonShuttingDown=true error="restart canceled" execDuration=26m48.335048705s exitStatus="{0 2023-09-02 21:19:21.606025924 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+вер 03 00:19:21 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:21.674699934+03:00" level=warning msg="ShouldRestart failed, container will not be restarted" container=663b7df02d4e89c8ec5f68ce51200910dd60bd2a0cabc75a341b5b1d694534ae daemonShuttingDown=true error="restart canceled" execDuration=26m48.416933351s exitStatus="{0 2023-09-02 21:19:21.622624773 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+вер 03 00:19:21 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:21.688097192+03:00" level=info msg="ignoring event" container=7d96243b75b2af023cafcca4c65c74339a48099e9b7206d693428cf48cee0ef9 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+вер 03 00:19:22 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:22.557275745+03:00" level=info msg="ignoring event" container=33e35206702cf7f572a1e3de66bcf40d258eff68a290e1eb11359d3a09b80719 module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+вер 03 00:19:22 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:22.566769672+03:00" level=warning msg="ShouldRestart failed, container will not be restarted" container=33e35206702cf7f572a1e3de66bcf40d258eff68a290e1eb11359d3a09b80719 daemonShuttingDown=true error="restart canceled" execDuration=26m49.129848742s exitStatus="{0 2023-09-02 21:19:22.548540624 +0000 UTC}" hasBeenManuallyStopped=false restartCount=0
+вер 03 00:19:23 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:23.340590628+03:00" level=info msg="ignoring event" container=80d37e3d083cf5ced1010adb6d2e7a1282e19f040cdc461c49d54e59d352bf3a module=libcontainerd namespace=moby topic=/tasks/delete type="*events.TaskDelete"
+вер 03 00:19:23 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:23.525154021+03:00" level=info msg="stopping event stream following graceful shutdown" error="<nil>" module=libcontainerd namespace=moby
+вер 03 00:19:23 volodimyr-System-Product-Name dockerd[1646]: time="2023-09-03T00:19:23.525435363+03:00" level=info msg="Daemon shutdown complete"
+вер 03 00:19:23 volodimyr-System-Product-Name systemd[1]: docker.service: Succeeded.
+вер 03 00:19:23 volodimyr-System-Product-Name systemd[1]: Stopped Docker Application Container Engine.

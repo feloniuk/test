@@ -1,0 +1,23 @@
+{
+    "name": "CoolOrca/B2B-module",
+    "description": "The Wholesale Functionality add-on enhances by introducing wholesale capabilities. This feature allows administrators or sellers to create specific wholesale products and define pricing tiers based on quantity. It empowers customers to conveniently purchase products in bulk quantities at discounted wholesale prices.",
+    "authors": [
+        {
+            "name": "CoolOrca",
+            "email": "support@coolorca.net"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\B2B\\": ""
+        }
+    }
+}

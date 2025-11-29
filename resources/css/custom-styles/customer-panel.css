@@ -1,0 +1,5 @@
+.sidebar-shadow{
+    -webkit-box-shadow: 11px 14px 5px -6px rgba(168,168,168,1);
+    -moz-box-shadow: 11px 14px 5px -6px rgba(168,168,168,1);
+    box-shadow: 11px 14px 5px -6px rgba(168,168,168,1);
+}

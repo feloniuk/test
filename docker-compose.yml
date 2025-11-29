@@ -1,0 +1,80 @@
+version: "3.7"
+services:
+  app:
+    build:
+      args:
+        user: sammy
+        uid: 1000
+      context: ./
+      dockerfile: Dockerfile
+    image: coolorca
+    container_name: coolorca-app
+    restart: always
+    working_dir: /var/www/
+    volumes:
+      - ./:/var/www
+    networks:
+      - coolorca
+
+
+  db:
+    image: mysql:5.7
+    container_name: db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_USER: ${DB_USERNAME}
+    command: --character-set-server=utf8 --collation-server=utf8_general_ci
+    ports:
+      - "6033:3306"
+    volumes:
+      - ./docker-compose/mysql/init:/docker-entrypoint-initdb.d
+      - ./docker-compose/mysql/db_data:/var/lib/mysql
+    networks:
+      - coolorca
+
+  redis:
+    image: redis:alpine
+    container_name: redis
+    command: redis-server --appendonly yes --requirepass "root"
+    volumes:
+      - ./docker-compose/redis/data:/data
+    ports:
+      - "8002:6379"
+    networks:
+      - coolorca
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: phpmyadmin
+    links:
+      - db
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      PMA_ARBITRARY: 1
+      UPLOAD_LIMIT: 300M
+    restart: always
+    ports:
+      - 8081:80
+    networks:
+      - coolorca
+
+
+
+  nginx:
+    image: nginx:alpine
+    container_name: coolorca-nginx
+    restart: always
+    ports:
+      - 80:80
+    volumes:
+      - ./:/var/www
+      - ./docker-compose/nginx:/etc/nginx/conf.d/
+    networks:
+      - coolorca
+
+networks:
+  coolorca:
+    driver: bridge
+
+

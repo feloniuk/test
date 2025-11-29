@@ -1,0 +1,15 @@
+<section>
+    <div class="mx-5 lg:mx-0">
+        <div class="grid py-10 grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 2xl:grid-cols-5 gap-x-3 md:gap-x-5 xl:gap-x-8 gap-y-5 lg:gap-y-5 xl:lg:gap-y-7 2xl:gap-y-8">
+            @foreach ($allProducts as $item)
+{{--                @dd($item->vendor->status)--}}
+                @if( $item['status'] != 'Draft' && $item['status'] != 'Pending Review' )
+                    @include('site.layouts.section.card-one')
+                @endif
+            @endforeach
+        </div>
+    </div>
+</section>
+<div class="px-4 z-index-1">
+    {{ $allProducts->links('pagination::tailwind') }}
+</div>

@@ -1,0 +1,13 @@
+{
+    "name": "GoogleAnalytics",
+    "alias": "googleanalytics",
+    "description": "",
+    "keywords": [],
+    "priority": 51,
+    "providers": [
+        "Modules\\GoogleAnalytics\\Providers\\GoogleAnalyticsServiceProvider"
+    ],
+    "aliases": {},
+    "files": ["vendor/autoload.php"],
+    "requires": []
+}

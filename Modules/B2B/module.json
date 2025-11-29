@@ -1,0 +1,14 @@
+{
+    "name": "B2B",
+    "alias": "b2b",
+    "version": "1.0",
+    "coolorca_version" : "1.3.0",
+    "type" : "premium",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

@@ -1,0 +1,52 @@
+.add-to-cart button, .buy-now button{
+    max-height: 46px;
+}
+.add-to-cart__button {
+    max-width: 151px;
+}
+.wishlist-card{
+    width: 46px;
+    height: 46px;
+}
+.cart-quantity{
+    height: 46px;
+}
+
+.order-card-btn, .pay-now{
+    max-height: 40px;
+    height: 40px;
+}
+
+.pay-now{
+    text-shadow: 0 -1px rgba(129, 128, 128, 0.1);
+    background: linear-gradient(-45deg,
+    #fd1d1d,
+    #fd1d1d,
+    #fd1d1d,
+    #ffcc00,
+    #fd1d1d,
+    #fd1d1d,
+    #fd1d1d);
+    box-shadow: inset #fd1d1d 0 -1px 1px, inset 0 1px 1px #fd1d1d, #ffcc00 0 0 0 1px, #fd1d1d 0 2px 5px;
+    -webkit-animation: pulsate 1.2s linear infinite;
+    animation: pulsate 1.2s linear infinite;
+}
+.pay-now:hover{
+    -webkit-animation-play-state: paused;
+    animation-play-state: paused;
+    cursor: pointer;
+}
+.pay-now:active{
+    top: 1px;
+    color: #fff;
+    text-shadow: 0 -1px rgba(0,0,0,.3), 0 0 5px #ffd, 0 0 8px #fff;
+    box-shadow: 0 -1px 3px rgba(0,0,0,.3), 0 1px 1px #fff, inset 0 1px 2px rgba(0,0,0,.8), inset 0 -1px 0 rgba(0,0,0,.05);
+}
+
+@-webkit-keyframes pulsate {
+    50% {color: #fff; text-shadow: 0 -1px rgba(0,0,0,.3), 0 0 5px #ffd, 0 0 8px #fff;}
+}
+@keyframes pulsate {
+    50% {color: #fff; text-shadow: 0 -1px rgba(0,0,0,.3), 0 0 5px #ffd, 0 0 8px #fff;}
+}
+
